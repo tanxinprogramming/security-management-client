@@ -1,0 +1,7 @@
+<div class="toast-test">
+    <input type="text" [field]="toastForm.message">
+    <input type="radio" class="radio radio-warn" value="warn" [field]="toastForm.type" />
+    <input type="radio" class="radio radio-info" value="info" [field]="toastForm.type" />
+    <input type="radio" class="radio radio-error" value="error" [field]="toastForm.type" />
+    <button class="btn btn-primary" (click)="sendMessage()">Send</button>
+</div>

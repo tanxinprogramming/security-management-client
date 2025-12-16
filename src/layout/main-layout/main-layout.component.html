@@ -1,0 +1,12 @@
+<div class="h-screen grid grid-cols-[300px_1fr] grid-rows-[100px_1fr]
+          bg-cyan-900 text-base-100 font-mono">
+  <aside class="col-start-1 row-start-1 row-span-2 p-5 bg-cyan-800">
+    <app-sidebar></app-sidebar>
+  </aside>
+  <nav class="col-start-2 row-start-1 flex items-center justify-between p-5 border-b border-b-cyan-50">
+    <app-navbar></app-navbar>
+  </nav>
+  <main class="col-start-2 row-start-2 p-5">
+    <router-outlet></router-outlet>
+  </main>
+</div>

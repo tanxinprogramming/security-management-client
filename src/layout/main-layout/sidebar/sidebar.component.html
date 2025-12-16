@@ -1,0 +1,60 @@
+<div class="flex flex-col">
+  <ul class="menu w-full text-xl">
+    <li>
+      <a [routerLink]="['/home']" [routerLinkActive]="'bg-cyan-500'">
+        首页
+      </a>
+    </li>
+    <li>
+      <details open>
+        <summary>单位管理</summary>
+        <ul>
+          <li>
+            <a [routerLink]="['/test']" [routerLinkActive]="'bg-cyan-500'">
+              Test
+            </a>
+          </li>
+          <li>
+            <a [routerLink]="['/error', '500']" [routerLinkActive]="'bg-cyan-500'">
+              Error
+            </a>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details open>
+        <summary>人员管理</summary>
+        <ul>
+          <li>
+            <a [routerLink]="['/test']" [routerLinkActive]="'bg-cyan-500'">
+              Test
+            </a>
+          </li>
+          <li>
+            <a [routerLink]="['/error', '500']" [routerLinkActive]="'bg-cyan-500'">
+              Error
+            </a>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details open>
+        <summary>数据管理</summary>
+        <ul>
+          <li>
+            <a [routerLink]="['/test']" [routerLinkActive]="'bg-cyan-500'">
+              Test
+            </a>
+          </li>
+          <li>
+            <a [routerLink]="['/error', '500']" [routerLinkActive]="'bg-cyan-500'">
+              Error
+            </a>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</div>

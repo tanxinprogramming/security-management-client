@@ -1,0 +1,26 @@
+<div class="flex flex-row items-center gap-2 text-2xl breadcrumbs">
+  <ul>
+    <li class="text-3xl font-bold link link-hover">
+        <a [routerLink]="['/home']">六险二金管理系统</a>
+    </li>
+    @for (bc of breadcrumbs$ | async; track bc.url; let last=$last) {
+      @if (!last) {
+        <li>
+          <a
+            [routerLink]="bc.url"
+            class="link link-hover"
+          >
+            {{ bc.label }}
+          </a>
+        </li>
+      }
+      @else {
+        <li>
+          <span class="font-semibold">
+            {{ bc.label }}
+          </span>
+        </li>
+      }
+    }
+  </ul>
+</div>

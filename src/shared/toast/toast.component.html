@@ -1,0 +1,13 @@
+<div class="toast toast-top toast-center z-50">
+  @for (toast of toasts$ | async; track toast.id) {
+      <div class="alert alert-info"
+           [ngClass]="{
+            'alert-success': toast.type === 'success',
+            'alert-error': toast.type === 'error',
+            'alert-info': toast.type === 'info',
+            'alert-warning': toast.type === 'warning'
+          }">
+        <span>{{ toast.message }}</span>
+      </div>
+  }
+</div>
